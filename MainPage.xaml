@@ -49,6 +49,12 @@
            <ListView.ItemTemplate>
                <DataTemplate>
                    <ViewCell>
+                       <ViewCell.ContextActions>
+                           <MenuItem Text="Delete"
+                                     IsDestructive="True"
+                                     Clicked="OnDeleteClicked"
+                                     CommandParameter="{Binding .}" />
+                       </ViewCell.ContextActions>
                        <Grid Padding="10,6"
                              ColumnDefinitions="*,Auto,Auto"
                              ColumnSpacing="8">
